@@ -63,7 +63,11 @@
 ### 方式一：作为 WorkBuddy 技能（推荐）
 
 ```bash
+# Gitee
 git clone https://gitee.com/mogu821/tax-cert-ledger.git ~/.workbuddy/skills/tax-cert-ledger
+
+# GitHub
+git clone https://github.com/mogu821/tax-cert-ledger.git ~/.workbuddy/skills/tax-cert-ledger
 ```
 
 克隆完直接说「把这几张完税凭证做个台账」。技能会按内置流程完成解压、提取、建表、重算和勾稽。
